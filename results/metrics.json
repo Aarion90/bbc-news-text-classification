@@ -1,0 +1,89 @@
+{
+  "n_articles": 2127,
+  "duplicates_removed": 98,
+  "best_model": "TF-IDF + Logistic Regression",
+  "results": [
+    {
+      "model": "TF-IDF + Logistic Regression",
+      "cv_macro_f1": 0.9746,
+      "test_accuracy": 0.9883,
+      "test_macro_f1": 0.9881
+    },
+    {
+      "model": "TF-IDF (1-2 grams) + Linear SVM",
+      "cv_macro_f1": 0.9746,
+      "test_accuracy": 0.9859,
+      "test_macro_f1": 0.9863
+    },
+    {
+      "model": "TF-IDF (1-2 grams) + Logistic Regression",
+      "cv_macro_f1": 0.9734,
+      "test_accuracy": 0.9859,
+      "test_macro_f1": 0.9861
+    },
+    {
+      "model": "BoW + Naive Bayes",
+      "cv_macro_f1": 0.9724,
+      "test_accuracy": 0.9836,
+      "test_macro_f1": 0.9831
+    },
+    {
+      "model": "TF-IDF + Naive Bayes",
+      "cv_macro_f1": 0.9606,
+      "test_accuracy": 0.9765,
+      "test_macro_f1": 0.9757
+    }
+  ],
+  "top_words": {
+    "business": [
+      "firm",
+      "bank",
+      "company",
+      "economic",
+      "market",
+      "price",
+      "share",
+      "investment"
+    ],
+    "entertainment": [
+      "film",
+      "star",
+      "music",
+      "singer",
+      "album",
+      "band",
+      "award",
+      "actor"
+    ],
+    "politics": [
+      "minister",
+      "party",
+      "labour",
+      "tory",
+      "government",
+      "blair",
+      "secretary",
+      "election"
+    ],
+    "sport": [
+      "club",
+      "match",
+      "cup",
+      "player",
+      "coach",
+      "season",
+      "play",
+      "win"
+    ],
+    "tech": [
+      "computer",
+      "user",
+      "technology",
+      "software",
+      "online",
+      "game",
+      "website",
+      "people"
+    ]
+  }
+}
